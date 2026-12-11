@@ -26,8 +26,13 @@ const logoUrl = 'https://raw.githubusercontent.com/MonogaPhotoBooth/Monoga.Photo
    ============================================ */
 const albums = [
   {
-   name: "Wedding SOON", date: "11 Desember", category: "Event", 
+   name: "Wedding (SOON)", date: "30 Desember", category: "Wedding", 
    albumLink: "Soon!!", 
+   image: "Soon!!" 
+  },
+  {
+   name: "Wedding Rama & Hening", date: "11 Desember", category: "Wedding", 
+   albumLink: "https://fotoshare.co/e/QkYAymBojWYyApmWljXiy", 
    image: "Soon!!" 
   },
   {
