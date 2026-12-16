@@ -91,7 +91,7 @@ const albums = [
    image: "https://raw.githubusercontent.com/MonogaPhotoBooth/Monoga.Photobooth/main/Yudi%20%26%20Devi.webp"
   },
   {
-   name: "Sappun Slow Summer in Bali", date: "8 Agustus", category: "Yoga Event",
+   name: "Sappun Slow Summer in Bali", date: "8 Agustus", category: "Yoga",
    albumLink: "https://fotoshare.co/e/Kaah5kKG2TdjM4dIWJ8iR",
    image: "https://raw.githubusercontent.com/MonogaPhotoBooth/Monoga.Photobooth/main/SAPPUN%208%20AGUSTUS.webp"
   },
