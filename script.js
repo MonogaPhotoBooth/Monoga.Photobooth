@@ -33,7 +33,7 @@ const albums = [
   {
    name: "Wedding Rama & Hening", date: "11 Desember", category: "Wedding", 
    albumLink: "https://fotoshare.co/e/QkYAymBojWYyApmWljXiy", 
-   image: "Soon!!" 
+   image: "https://raw.githubusercontent.com/MonogaPhotoBooth/All-Photo-Banner/refs/heads/main/Rama%20%26%20Hening.jpg" 
   },
   {
    name: "Teazzi Event Hallowen", date: "31 Oktober", category: "Event", 
